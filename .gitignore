@@ -31,3 +31,6 @@ Temporary Items
 
 # Logs
 *.log
+
+# OMC state files
+.omc/
